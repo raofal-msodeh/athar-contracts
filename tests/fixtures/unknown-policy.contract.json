@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "title": "unknown policy should not evaluate",
+  "cases": [
+    {
+      "id": "unknown-policy",
+      "kind": "equivalence",
+      "policy": "silent-autofix",
+      "left": "أحمد",
+      "right": "احمد",
+      "expected": true
+    }
+  ]
+}

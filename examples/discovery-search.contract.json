@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "title": "Arabic discovery search contract",
+  "cases": [
+    {
+      "id": "alef-variants-match",
+      "kind": "equivalence",
+      "label": "Alef variants match in discovery",
+      "policy": "discovery",
+      "left": "أحمد",
+      "right": "احمد",
+      "expected": true
+    },
+    {
+      "id": "taa-marbuta-is-cautious",
+      "kind": "equivalence",
+      "label": "Search-safe preserves ة versus ه",
+      "policy": "search-safe",
+      "left": "مدرسة",
+      "right": "مدرسه",
+      "expected": false
+    },
+    {
+      "id": "reject-bidi-override",
+      "kind": "invariant",
+      "label": "Reject a hidden RTL override",
+      "invariant": "no-bidi-controls",
+      "value": "طلب‮123",
+      "expected": false
+    }
+  ]
+}

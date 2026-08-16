@@ -1,0 +1,6 @@
+Athar Contracts is an original behavior-contract and regression-reporting implementation.
+
+Problem framing and future Python adapter considerations were informed by AraNorm:
+https://github.com/raofal-msodeh/AraNorm
+
+AraNorm is MIT licensed. No AraNorm source code is included in this repository as of the initial proof release.

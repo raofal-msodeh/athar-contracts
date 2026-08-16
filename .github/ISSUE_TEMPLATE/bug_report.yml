@@ -1,0 +1,29 @@
+name: Behavior regression
+description: Report an unexpected Arabic matching or invariant outcome.
+title: "regression: "
+labels: ["bug", "behavior"]
+body:
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Minimal synthetic fixture
+      description: Remove private or production text. Include the smallest reproducible JSON case.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed result
+      description: State the policy, expected boolean, actual boolean, and CLI version/commit.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I removed secrets, personal data, and production-sensitive content.
+          required: true
+        - label: I searched existing issues before opening this report.
+          required: true

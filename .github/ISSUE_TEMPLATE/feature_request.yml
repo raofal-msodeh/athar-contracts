@@ -1,0 +1,26 @@
+name: Policy or adapter proposal
+description: Propose a narrowly scoped behavior capability with evidence.
+title: "proposal: "
+labels: ["proposal"]
+body:
+  - type: textarea
+    id: user-job
+    attributes:
+      label: User job and failure mode
+      description: Describe the repeated workflow failure, not only an implementation idea.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and counterexample
+      description: Include public links or a synthetic fixture showing both desired behavior and a risk case.
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Scope boundary
+      description: Explain what this proposal will not solve.
+    validations:
+      required: true
